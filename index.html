@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentine Untuk Kamu ❤️</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    body{
+      height: 100vh;
+      overflow: hidden;
+      background: radial-gradient(circle at top, #ffb3c6, #ff4d6d, #590d22);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    /* CARD */
+    .card{
+      width: 90%;
+      max-width: 420px;
+      background: rgba(255,255,255,0.16);
+      border: 1.5px solid rgba(255,255,255,0.35);
+      backdrop-filter: blur(12px);
+      padding: 28px 22px;
+      border-radius: 22px;
+      text-align: center;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+      position: relative;
+      z-index: 10;
+      animation: pop 1.2s ease;
+    }
+
+    @keyframes pop{
+      0%{transform: scale(0.8); opacity: 0;}
+      100%{transform: scale(1); opacity: 1;}
+    }
+
+    h1{
+      font-size: 26px;
+      color: white;
+      text-shadow: 0 0 14px rgba(255,255,255,0.7);
+      margin-bottom: 8px;
+    }
+
+    .name{
+      font-size: 34px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 14px;
+      text-shadow: 0 0 20px rgba(255,255,255,0.95);
+      letter-spacing: 1px;
+    }
+
+    p{
+      font-size: 14px;
+      color: rgba(255,255,255,0.95);
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .btn{
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      background: linear-gradient(135deg, #ff2e63, #ff004c);
+      color: white;
+      font-weight: 700;
+      font-size: 14px;
+      transition: 0.25s;
+      box-shadow: 0 0 18px rgba(255, 46, 99, 0.7);
+    }
+
+    .btn:hover{
+      transform: scale(1.06);
+      filter: brightness(1.08);
+    }
+
+    .small{
+      margin-top: 12px;
+      font-size: 12px;
+      opacity: 0.9;
+      color: rgba(255,255,255,0.9);
+    }
+
+    /* LOVE BACKGROUND */
+    .hearts{
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .heart{
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      background: rgba(255,255,255,0.92);
+      transform: rotate(-45deg);
+      border-radius: 4px;
+      opacity: 0.8;
+      filter: drop-shadow(0 0 10px rgba(255,255,255,0.35));
+      animation: floatUp linear infinite, glow 2.5s ease-in-out infinite;
+    }
+
+    .heart::before,
+    .heart::after{
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      background: rgba(255,255,255,0.92);
+      border-radius: 50%;
+    }
+
+    .heart::before{
+      top: -7px;
+      left: 0;
+    }
+
+    .heart::after{
+      left: 7px;
+      top: 0;
+    }
+
+    /* LOVE MELAYANG KE ATAS (lebih romantis daripada jatuh) */
+    @keyframes floatUp{
+      0%{
+        transform: translateY(110vh) translateX(0) rotate(-45deg);
+        opacity: 0;
+      }
+      15%{ opacity: 0.9; }
+      100%{
+        transform: translateY(-120px) translateX(60px) rotate(-45deg);
+        opacity: 0;
+      }
+    }
+
+    /* Glow halus */
+    @keyframes glow{
+      0%,100%{ filter: drop-shadow(0 0 8px rgba(255,255,255,0.25)); }
+      50%{ filter: drop-shadow(0 0 18px rgba(255,255,255,0.55)); }
+    }
+
+    /* Biar variasi */
+    .heart:nth-child(1){ left: 8%;  animation-duration: 9s;  transform: scale(0.6) rotate(-45deg); }
+    .heart:nth-child(2){ left: 15%; animation-duration: 12s; transform: scale(0.9) rotate(-45deg); opacity: 0.65; }
+    .heart:nth-child(3){ left: 22%; animation-duration: 10s; transform: scale(0.5) rotate(-45deg); }
+    .heart:nth-child(4){ left: 30%; animation-duration: 14s; transform: scale(1.1) rotate(-45deg); opacity: 0.7; }
+    .heart:nth-child(5){ left: 38%; animation-duration: 11s; transform: scale(0.7) rotate(-45deg); }
+    .heart:nth-child(6){ left: 46%; animation-duration: 13s; transform: scale(0.55) rotate(-45deg); opacity: 0.6; }
+    .heart:nth-child(7){ left: 54%; animation-duration: 10.5s; transform: scale(0.85) rotate(-45deg); }
+    .heart:nth-child(8){ left: 62%; animation-duration: 15s; transform: scale(0.65) rotate(-45deg); opacity: 0.55; }
+    .heart:nth-child(9){ left: 70%; animation-duration: 12.5s; transform: scale(1.0) rotate(-45deg); }
+    .heart:nth-child(10){ left: 78%; animation-duration: 9.5s; transform: scale(0.5) rotate(-45deg); opacity: 0.6; }
+    .heart:nth-child(11){ left: 86%; animation-duration: 13.5s; transform: scale(0.9) rotate(-45deg); }
+    .heart:nth-child(12){ left: 93%; animation-duration: 11.5s; transform: scale(0.7) rotate(-45deg); opacity: 0.7; }
+
+    /* Tambahan bintang kecil biar romantis */
+    .sparkle{
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: rgba(255,255,255,0.8);
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(255,255,255,0.6);
+      animation: twinkle 2.5s infinite ease-in-out;
+      opacity: 0.7;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    @keyframes twinkle{
+      0%,100%{ transform: scale(0.7); opacity: 0.35; }
+      50%{ transform: scale(1.3); opacity: 0.95; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- love kecil-kecil bervariasi -->
+  <div class="hearts">
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+
+    <!-- sparkle -->
+    <div class="sparkle" style="top:12%; left:18%;"></div>
+    <div class="sparkle" style="top:22%; left:72%;"></div>
+    <div class="sparkle" style="top:65%; left:12%;"></div>
+    <div class="sparkle" style="top:78%; left:85%;"></div>
+    <div class="sparkle" style="top:40%; left:50%;"></div>
+  </div>
+
+  <div class="card">
+    <h1>Happy Valentine 💌</h1>
+
+    <!-- GANTI NAMA PACAR DI SINI -->
+    <div class="name">CHIKAA ❤️</div>
+
+    <p>
+      Aku gak butuh hari spesial buat sayang kamu…<br>
+      tapi aku seneng banget kalau hari ini bisa bikin kamu makin bahagia 💖
+    </p>
+
+    <button class="btn" onclick="alert('Makasih udah jadi orang favorit aku ❤️🥰')">
+      Klik sini yaa 😚
+    </button>
+
+    <div class="small">Dari aku yang selalu sayang kamu 🌹</div>
+  </div>
+
+</body>
+</html>
